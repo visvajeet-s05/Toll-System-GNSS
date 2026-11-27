@@ -1,0 +1,8 @@
+{
+  "name": "NavIC-Toll Spatial Studio",
+  "description": "Real-time 3D Pure GNSS and 5G V2X Electronic Toll Collection visualizer with integrated Google Maps highway route and live traffic flow analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
